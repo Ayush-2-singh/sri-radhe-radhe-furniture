@@ -1,7 +1,18 @@
 # Sri Radhe Radhe Furniture
 
+**Live:** https://sri-radhe-radhe-furniture.vercel.app
+
 A single-page website for a handcrafted solid-sheesham furniture business.
 Plain HTML, CSS and JavaScript — no build step, no dependencies.
+
+## Deploy
+
+The repo is connected to Vercel, so every push to `main` publishes to
+production automatically. For a manual deploy from this folder:
+
+```bash
+vercel --prod
+```
 
 ## Run it
 
